@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Course Showcase</title><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box;margin:0}body{font:1rem/1.6 Figtree,sans-serif;background:#12443F;color:#fff;padding:48px 5%}
+h1{font:700 clamp(2.2rem,7vw,4.5rem)/1.1 'Bricolage Grotesque',sans-serif;animation:reveal 1.2s ease both}
+@keyframes reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px;margin-top:48px;perspective:900px}
+.card{position:relative;height:320px;overflow:hidden;border-radius:16px;transition:transform .4s,box-shadow .4s}
+.art{position:absolute;inset:0;background:var(--bg);filter:saturate(.6);transition:filter .4s,transform .6s}
+.art::after{content:"";position:absolute;width:140px;height:140px;right:30px;top:30px;background:#ffffff66;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);animation:float 4s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(30px) rotate(90deg)}}
+.info{position:absolute;inset:auto 12px 12px;padding:16px;border-radius:10px;background:#0b2b2899;backdrop-filter:blur(10px)}
+.card:hover,.card:focus-visible{transform:translateY(-10px) rotateX(5deg);box-shadow:0 24px 40px #0007}
+.card:hover .art,.card:focus-visible .art{filter:saturate(1.3);transform:scale(1.08)}
+.card:focus-visible{outline:3px solid #F2A93B}
+@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}.card:hover,.card:focus-visible,.card:hover .art,.card:focus-visible .art{transform:none!important}}
+</style></head><body><h1>Pick your next course</h1><main class="grid">
+<article class="card" tabindex="0"><div class="art" style="--bg:linear-gradient(135deg,#F2A93B,#c4512d)"></div><div class="info"><h2>HTML and CSS</h2><p>Layouts that fit every screen.</p></div></article>
+<article class="card" tabindex="0"><div class="art" style="--bg:linear-gradient(135deg,#4cb8a4,#1d5f8a)"></div><div class="info"><h2>React</h2><p>Build screens from reusable parts.</p></div></article>
+<article class="card" tabindex="0"><div class="art" style="--bg:linear-gradient(135deg,#8d6bd1,#d0567f)"></div><div class="info"><h2>TypeScript</h2><p>Catch mistakes before you run.</p></div></article>
+</main></body></html>
