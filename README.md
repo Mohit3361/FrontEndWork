@@ -4,7 +4,7 @@
 
 * Webpage: open `Q1/index.html`
 * Figma screens: `Q1/figma-screens/`
-* Figma prototype link: https://www.figma.com/design/sZMVa3IeD1VPFh0DSVSB5s/StudyNest?node-id=0-1\&t=LqonTMAZXaH46SnM-1
+* Figma prototype link: https://www.figma.com/design/sZMVa3IeD1VPFh0DSVSB5s/StudyNest?node-id=0-1
 
 ## Q2: Advanced CSS showcase
 
